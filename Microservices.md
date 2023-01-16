@@ -31,7 +31,8 @@ Service is responsible for calculating ad location based on coordinates
 
 To start any of these services configure `.env` file from `.env.example` or change the needed yaml file inside `settings` folder and run the command below inside the service folder:
 
-`bin/puma`
+`bin/puma
+`
 
 ## Interaction diagram
 
