@@ -10,7 +10,7 @@ Monolith application is divided into several microservices:
 * RPC
 * AMPQ
 
-**Databases: *
+**Databases:**
 
 * Postgres database for User
 * Postgres database for Ads
